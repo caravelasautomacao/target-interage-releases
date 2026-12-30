@@ -1,16 +1,16 @@
 {
-  "version": "4.50",
-  "notes": "\u00cdcones no menu e aviso para o suporte.",
+  "version": "4.51",
+  "notes": "Fechamento anual (DRE) com lancamento de despesas, novidades e guia no painel, botao Atualizar agora e protecao da configuracao.",
   "files": {
     "x64": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.50/TargetInterageDashboard-Setup.exe",
-      "sha256": "6f8e8064ef8653d246200e095d2978d0d240dd345524c12d433e9773bd9cdd20",
-      "size": 66589508
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.51/TargetInterageDashboard-Setup.exe",
+      "sha256": "cac5b621eedef483e7dd2480362093fb63c7c73b4ec340eb53cbddddec32f558",
+      "size": 66608617
     },
     "x86": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.50/TargetInterageDashboard-Setup-32bit.exe",
-      "sha256": "f2ce6aaf2cfee7ec3d404c45ee988c0bd394f51172cde22fadc88ffe70475718",
-      "size": 16107577
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.51/TargetInterageDashboard-Setup-32bit.exe",
+      "sha256": "2bdd6d6ba690dcd1be54f46e18c26ab2a207721a7a9f36e82105e4a8bc75edef",
+      "size": 16131605
     }
   },
   "previous": {
@@ -28,5 +28,5 @@
       }
     }
   },
-  "signature": "b984cc08c70dad3fb74611382ec4f44b25ddcfee9cc78b03f76bff11fceed172aa8070c4dd2443859805584d0dddbc6b0ab82b0afa3068eb58a4065efa73bd07"
+  "signature": "f478df34b3aef0855068324f557508d7cdb6cb306a81a337cfda635f2f19f5638f0719a1bdb82edd41219a5543cdfe04341114ef6b9694a394db1f7da619170f"
 }
