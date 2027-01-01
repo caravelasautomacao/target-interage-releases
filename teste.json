@@ -1,16 +1,16 @@
 {
-  "version": "4.52",
-  "notes": "Contas pagas do ERP na DRE anual e relatorios do fechamento anual pelo Assistente e pelo WhatsApp do administrador.",
+  "version": "4.53",
+  "notes": "Transferencias entre filiais, graficos mes a mes no DRE e nas transferencias, Assistente mais exato no lucro e nas despesas, e ajustes da virada do ano.",
   "files": {
     "x64": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.52/TargetInterageDashboard-Setup.exe",
-      "sha256": "ea287eba383ed05a99bcefdc883b0cd913102b3e7f4ae42793b797e29e83efdd",
-      "size": 66620988
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.53/TargetInterageDashboard-Setup.exe",
+      "sha256": "ac050ddc1a6916b06db3dd994d447b9f148a357369d72fbbdeb89e36f28e6778",
+      "size": 66640101
     },
     "x86": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.52/TargetInterageDashboard-Setup-32bit.exe",
-      "sha256": "2b0fc439daf467fe6c05b1e40ad0f8bd373ca57f2cebca96336b04092afe9d21",
-      "size": 16146915
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.53/TargetInterageDashboard-Setup-32bit.exe",
+      "sha256": "5339dcc946c5dd99425b3324bfa6be64e0c1e0f06c152f768a0af6339b2f9325",
+      "size": 16124418
     }
   },
   "previous": {
@@ -28,5 +28,5 @@
       }
     }
   },
-  "signature": "f33586ef198e6734a01deb80b2449f788e9e61585011224cd71b918beed794e1c52a294bcbf4bd037f6206046b36cadd82a480ec32412d112960261025fa290b"
+  "signature": "b1f9a11e8d82c6401528bc621582002ebf200e1214c22bc9bbab0becd9f387875edc2f5ed28bcce78b278596958e1b9975deb0775dc6ecf0a0eddcae0af5b002"
 }
