@@ -1,16 +1,16 @@
 {
-  "version": "4.55",
-  "notes": "Fechamento anual: valores do Interage j\u00e1 preenchidos e edit\u00e1veis, Salvar rascunho e despesas da conta de fornecedores na linha certa.",
+  "version": "4.56",
+  "notes": "Fechamento anual: ver os lan\u00e7amentos um a um, escolher a linha de cada um, bot\u00f5es de explica\u00e7\u00e3o e quadro Aten\u00e7\u00e3o.",
   "files": {
     "x64": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.55/TargetInterageDashboard-Setup.exe",
-      "sha256": "ddeff493ae2356cacdf69c5131dbac09d3b57402e7c1d9557622511829783c99",
-      "size": 66649152
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.56/TargetInterageDashboard-Setup.exe",
+      "sha256": "6aacf7e7144364aa44169e1d06dc615c64ba6403d6ae2334043bfd37ec8b04a8",
+      "size": 66658849
     },
     "x86": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.55/TargetInterageDashboard-Setup-32bit.exe",
-      "sha256": "321011445ddfaf8cdbc5c840ad3ee680d249f44386a42c191bf61ff550163bb7",
-      "size": 16135626
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.56/TargetInterageDashboard-Setup-32bit.exe",
+      "sha256": "6b0eeb0464a59eb8abd7cff40854f29e71cd62c5ed6262128a7cdef6adcc8c1a",
+      "size": 16140796
     }
   },
   "previous": {
@@ -28,5 +28,5 @@
       }
     }
   },
-  "signature": "033b034af4c4623c41143f6cca3164835ad112421b524eacd42bc941509bf94590ab16c8ffcf45693b2e3e384b86c96e0b035b8bea6e88af79b3877a8dd5cf08"
+  "signature": "10d2eac7b0d007c2627f4313f5fc96219b095c134f3ed45acf5501aba217a5fd6b022ead5d2cdaa9b7a9d386474812c69c0982a18866ea1e4d9a1fc824547205"
 }
