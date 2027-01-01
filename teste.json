@@ -1,16 +1,16 @@
 {
-  "version": "4.57",
-  "notes": "Fechamento anual: aviso de resultado parcial no PDF e no Assistente, aplicar a escolha aos lan\u00e7amentos iguais e busca nos lan\u00e7amentos.",
+  "version": "4.58",
+  "notes": "Termos de uso no primeiro acesso: cada usu\u00e1rio l\u00ea e marca como lido.",
   "files": {
     "x64": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.57/TargetInterageDashboard-Setup.exe",
-      "sha256": "ce9b4a7427a2b91536e3121d1906d7d159a795da44756a2675c8250626a4ed66",
-      "size": 66659941
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.58/TargetInterageDashboard-Setup.exe",
+      "sha256": "f4080f4e942d2875a550101cc129d66e2535ad1ded5946cabfffe0564065b1fe",
+      "size": 66665970
     },
     "x86": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.57/TargetInterageDashboard-Setup-32bit.exe",
-      "sha256": "005e356f784a0b16a5ad79162fcffa367b6de6a715d00f0e4f3730be618b01e1",
-      "size": 16140285
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.58/TargetInterageDashboard-Setup-32bit.exe",
+      "sha256": "38d5179cda4c785c8f4021c7d439d4ad0e6c8540b5d5adbd9e3a3b1c4543731c",
+      "size": 16144927
     }
   },
   "previous": {
@@ -28,5 +28,5 @@
       }
     }
   },
-  "signature": "c88f83ec8b48ebb3745fe850ab4f39fa7b0b01287fc7f5c568e5b787e8d03a5cdc6ec7d05e40d54bafa3ea9b98ce5216d4cfc735180c7a6f6c42a649873bab00"
+  "signature": "990a4d466d8ec789d7e00d732a1f4702597c5fe68ecbd546c3090278653d5d2b0ba0c7d70908a628a1e77a8c86071b3106222d1719791fe22cdd1b7cc3ccd501"
 }
