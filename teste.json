@@ -1,32 +1,32 @@
 {
-  "version": "4.53",
-  "notes": "Transferencias entre filiais, graficos mes a mes no DRE e nas transferencias, Assistente mais exato no lucro e nas despesas, e ajustes da virada do ano.",
+  "version": "4.54",
+  "notes": "Assistente mais certo (estoque, boletos do m\u00eas, comiss\u00e3o, vendas do dia, transfer\u00eancias) e DRE com os lan\u00e7amentos na linha certa.",
   "files": {
     "x64": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.53/TargetInterageDashboard-Setup.exe",
-      "sha256": "ac050ddc1a6916b06db3dd994d447b9f148a357369d72fbbdeb89e36f28e6778",
-      "size": 66640101
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.54/TargetInterageDashboard-Setup.exe",
+      "sha256": "6b6b63de4b5a2ec642d7c97153d3001b242df200144a1d671b6c365849c812c4",
+      "size": 66648200
     },
     "x86": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.53/TargetInterageDashboard-Setup-32bit.exe",
-      "sha256": "5339dcc946c5dd99425b3324bfa6be64e0c1e0f06c152f768a0af6339b2f9325",
-      "size": 16124418
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.54/TargetInterageDashboard-Setup-32bit.exe",
+      "sha256": "ae36044bf9f4d571a2d4d40591fa00ba491b3f66b97ab1abfbbd63d9b3d2f2a6",
+      "size": 16133403
     }
   },
   "previous": {
-    "version": "4.49",
+    "version": "4.53",
     "files": {
       "x64": {
-        "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.49/TargetInterageDashboard-Setup.exe",
-        "sha256": "46158649d0ae2836fd652c47d1905d52eb07eb8896907b378fe8aac0de28d498",
-        "size": 66577649
+        "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.53/TargetInterageDashboard-Setup.exe",
+        "sha256": "ac050ddc1a6916b06db3dd994d447b9f148a357369d72fbbdeb89e36f28e6778",
+        "size": 66640101
       },
       "x86": {
-        "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.49/TargetInterageDashboard-Setup-32bit.exe",
-        "sha256": "d8a87878eb87461828589bed101e116670b54f0eea7877f6bc6781bd5ea9e9d1",
-        "size": 16100492
+        "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.53/TargetInterageDashboard-Setup-32bit.exe",
+        "sha256": "5339dcc946c5dd99425b3324bfa6be64e0c1e0f06c152f768a0af6339b2f9325",
+        "size": 16124418
       }
     }
   },
-  "signature": "b1f9a11e8d82c6401528bc621582002ebf200e1214c22bc9bbab0becd9f387875edc2f5ed28bcce78b278596958e1b9975deb0775dc6ecf0a0eddcae0af5b002"
+  "signature": "0f1bc03af149340eb82c5730dda53a3690d07dc2ad70514a06eb4de567e3644a061e5343090e4231fc6e8b194736cf36f7b32efd7030715cce97738834246903"
 }
