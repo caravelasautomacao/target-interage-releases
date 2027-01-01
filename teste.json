@@ -1,16 +1,16 @@
 {
-  "version": "4.54",
-  "notes": "Assistente mais certo (estoque, boletos do m\u00eas, comiss\u00e3o, vendas do dia, transfer\u00eancias) e DRE com os lan\u00e7amentos na linha certa.",
+  "version": "4.55",
+  "notes": "Fechamento anual: valores do Interage j\u00e1 preenchidos e edit\u00e1veis, Salvar rascunho e despesas da conta de fornecedores na linha certa.",
   "files": {
     "x64": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.54/TargetInterageDashboard-Setup.exe",
-      "sha256": "6b6b63de4b5a2ec642d7c97153d3001b242df200144a1d671b6c365849c812c4",
-      "size": 66648200
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.55/TargetInterageDashboard-Setup.exe",
+      "sha256": "ddeff493ae2356cacdf69c5131dbac09d3b57402e7c1d9557622511829783c99",
+      "size": 66649152
     },
     "x86": {
-      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.54/TargetInterageDashboard-Setup-32bit.exe",
-      "sha256": "ae36044bf9f4d571a2d4d40591fa00ba491b3f66b97ab1abfbbd63d9b3d2f2a6",
-      "size": 16133403
+      "url": "https://github.com/caravelasautomacao/target-interage-releases/releases/download/v4.55/TargetInterageDashboard-Setup-32bit.exe",
+      "sha256": "321011445ddfaf8cdbc5c840ad3ee680d249f44386a42c191bf61ff550163bb7",
+      "size": 16135626
     }
   },
   "previous": {
@@ -28,5 +28,5 @@
       }
     }
   },
-  "signature": "0f1bc03af149340eb82c5730dda53a3690d07dc2ad70514a06eb4de567e3644a061e5343090e4231fc6e8b194736cf36f7b32efd7030715cce97738834246903"
+  "signature": "033b034af4c4623c41143f6cca3164835ad112421b524eacd42bc941509bf94590ab16c8ffcf45693b2e3e384b86c96e0b035b8bea6e88af79b3877a8dd5cf08"
 }
